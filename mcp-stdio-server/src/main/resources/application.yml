@@ -1,0 +1,14 @@
+spring:
+  main:
+    web-application-type: none # 关闭Web容器
+    banner-mode: off # 关闭banner信息，避免输出的一些干扰
+  ai:
+    mcp:
+      server:
+        name: mcp-stdio-server
+        base-url: 1.0.0
+        stdio: true # 采用stdio传输模式
+        type: sync # 开户异步调用
+logging:
+  pattern:
+    console: "" # 清空日志，避免日志被输出到客户端

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-stdio-server": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "D:\\Study\\Fyfe-AI-MCP\\mcp-stdio-server\\target\\mcp-stdio-server.jar"
+      ]
+    }
+  }
+}

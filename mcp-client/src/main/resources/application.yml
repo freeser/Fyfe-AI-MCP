@@ -7,6 +7,12 @@ spring:
           model: qwen3-max
     mcp:
       client:
+        # STDIO方式配置（保留）
         stdio:
           servers-configuration: classpath:conf/mcp-server-config.json
+        # SSE方式配置（新增）
+        sse:
+          connections:
+            mcp-sse-server:
+              url: http://localhost:8081/sse    # SSE服务端点地址
 

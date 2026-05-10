@@ -6,6 +6,7 @@
       <list>
         <option value="$PROJECT_DIR$/pom.xml" />
         <option value="$PROJECT_DIR$/mcp-client/pom.xml" />
+        <option value="$PROJECT_DIR$/mcp-sse-server/pom.xml" />
       </list>
     </option>
   </component>

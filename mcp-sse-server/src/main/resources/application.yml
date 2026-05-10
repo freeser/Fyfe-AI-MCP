@@ -1,0 +1,9 @@
+spring:
+  ai:
+    mcp:
+      server:
+        name: mcp-sse-server     # MCP Server名称
+        version: 1.0.0           # 版本号
+        type: async              # 异步调用模式
+server:
+  port: 8081                    # HTTP服务端口，SSE需要开放端口供Client连接
